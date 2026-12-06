@@ -1,0 +1,285 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F1F5F4;
+    color: #1E293B;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    background-color: #0F3D3E;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+#logo {
+    height: 40px;
+    display: block;
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+}
+
+main {
+    max-width: 1100px;
+    width: 100%;
+    margin: 24px auto;
+    padding: 0 20px;
+    flex: 1;
+}
+
+footer {
+    background-color: #0F3D3E;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    margin-top: auto;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.gomb {
+    display: inline-block;
+    background-color: #15803D;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+}
+
+.gomb:hover {
+    background-color: #14532D;
+}
+
+.kiemelt {
+    background-image: url('hatter.jpg');
+    background-position: center;
+    background-size: cover;
+    color: white;
+    text-align: left;
+    padding: 90px 40px;
+    border-left: 12px solid #4ADE80;
+    border-radius: 8px;
+    margin-bottom: 32px;
+}
+
+.kiemelt h1 {
+    margin-top: 0;
+    font-size: 2.3em;
+}
+
+.kiemelt p {
+    max-width: 480px;
+    margin-bottom: 24px;
+}
+
+h2 {
+    text-align: left;
+    padding-bottom: 6px;
+    border-bottom: 4px solid #4ADE80;
+    margin-top: 36px;
+    margin-bottom: 24px;
+}
+
+.kinalat {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.kartya {
+    background-color: white;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.kartya:hover {
+    transform: translateY(-8px);
+}
+
+.kartya img {
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.kartya h3 {
+    margin: 8px 0 12px 0;
+}
+
+.ar {
+    display: inline-block;
+    padding: 4px 16px;
+    border-radius: 20px;
+    background-color: #0F3D3E;
+    color: white;
+    font-weight: bold;
+    margin: 0;
+}
+
+.elonyok {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+    list-style-position: inside;
+}
+
+.elonyok li {
+    padding: 14px;
+    background-color: white;
+    border-bottom: 3px solid #4ADE80;
+    border-radius: 4px;
+}
+
+.arlista {
+    width: 100%;
+    background-color: white;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+}
+
+.arlista th,
+.arlista td {
+    padding: 10px;
+    border-bottom: 1px solid #CBD5E1;
+    text-align: left;
+}
+
+.arlista th {
+    background-color: #0F3D3E;
+    color: white;
+}
+
+.arlista tbody tr:nth-child(even) {
+    background-color: #E2E8F0;
+}
+
+/* Űrlapok */
+.urlapdoboz {
+    max-width: 450px;
+    margin: 24px auto;
+    background-color: white;
+    padding: 32px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.urlapdoboz h1 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.urlapdoboz form > label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 4px;
+    font-weight: 500;
+}
+
+.urlapdoboz input,
+.urlapdoboz select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.urlapdoboz input[type="checkbox"],
+.urlapdoboz input[type="radio"] {
+    width: auto;
+}
+
+.urlapdoboz input:focus,
+.urlapdoboz select:focus {
+    outline: 3px solid #4ADE80;
+}
+
+.valaszto {
+    margin-top: 12px;
+    border: 1px solid #9CA3AF;
+    border-radius: 6px;
+    padding: 10px 14px;
+}
+
+.valaszto label {
+    margin-right: 12px;
+}
+
+.jelolo {
+    margin: 16px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.urlapdoboz .gomb {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.urlapdoboz > p {
+    margin-top: 16px;
+    margin-bottom: 0;
+    font-size: 0.95em;
+}
+
+/* Reszponzív nézet */
+@media (max-width: 700px) {
+    header {
+        position: static;
+        flex-direction: column;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .kiemelt h1 {
+        font-size: 1.7em;
+    }
+
+    .arlista {
+        font-size: 85%;
+    }
+
+    .elonyok {
+        grid-template-columns: 1fr;
+    }
+
+    .kiemelt {
+        padding: 40px 20px;
+    }
+}
